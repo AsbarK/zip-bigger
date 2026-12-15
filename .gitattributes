@@ -1,0 +1,2 @@
+testfiles/* -text
+*.csv -text

@@ -1,0 +1,9 @@
+tool,tool_version,setting,file,zip_bytes
+Compress-Archive,Microsoft.PowerShell.Archive 1.0.1.0 on PowerShell 5.1.26100.9818,default level,pg11.txt,61311
+Compress-Archive,Microsoft.PowerShell.Archive 1.0.1.0 on PowerShell 5.1.26100.9818,default level,titanic.csv,22022
+Compress-Archive,Microsoft.PowerShell.Archive 1.0.1.0 on PowerShell 5.1.26100.9818,default level,blue-marble.bmp,415469
+Compress-Archive,Microsoft.PowerShell.Archive 1.0.1.0 on PowerShell 5.1.26100.9818,default level,blue-marble.jpg,51062
+Compress-Archive,Microsoft.PowerShell.Archive 1.0.1.0 on PowerShell 5.1.26100.9818,default level,pg11.zip,61445
+Compress-Archive,Microsoft.PowerShell.Archive 1.0.1.0 on PowerShell 5.1.26100.9818,default level,random.bin,100153
+Compress-Archive,Microsoft.PowerShell.Archive 1.0.1.0 on PowerShell 5.1.26100.9818,default level,one-byte.bin,237
+Compress-Archive,Microsoft.PowerShell.Archive 1.0.1.0 on PowerShell 5.1.26100.9818,default level,own-code.rs,5487

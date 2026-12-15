@@ -1,0 +1,11 @@
+[package]
+name = "zip-bigger-window"
+version = "0.1.0"
+edition = "2021"
+
+# The window is its own program so that the compressor keeps no crates at all.
+# macroquad draws; it also contains PNG and zlib code, which nothing here calls.
+[dependencies]
+macroquad = "0.4.16"
+
+[workspace]
